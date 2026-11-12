@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="tb_master_control_unit_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="glbl" />
+            <top_module name="tb_master_control_unit" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="0fs"></ZoomStartTime>
+      <ZoomEndTime time="2972001fs"></ZoomEndTime>
+      <Cursor1Time time="1465000fs"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="167"></NameColumnWidth>
+      <ValueColumnWidth column_width="78"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="13" />
+   <wvobject fp_name="/tb_master_control_unit/clk" type="logic">
+      <obj_property name="ElementShortName">clk</obj_property>
+      <obj_property name="ObjectShortName">clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_master_control_unit/reset" type="logic">
+      <obj_property name="ElementShortName">reset</obj_property>
+      <obj_property name="ObjectShortName">reset</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_master_control_unit/i_cmd_get_sw" type="logic">
+      <obj_property name="ElementShortName">i_cmd_get_sw</obj_property>
+      <obj_property name="ObjectShortName">i_cmd_get_sw</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_master_control_unit/i_cmd_get_w" type="logic">
+      <obj_property name="ElementShortName">i_cmd_get_w</obj_property>
+      <obj_property name="ObjectShortName">i_cmd_get_w</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_master_control_unit/i_cmd_get_sr04" type="logic">
+      <obj_property name="ElementShortName">i_cmd_get_sr04</obj_property>
+      <obj_property name="ObjectShortName">i_cmd_get_sr04</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_master_control_unit/i_cmd_get_dht11" type="logic">
+      <obj_property name="ElementShortName">i_cmd_get_dht11</obj_property>
+      <obj_property name="ObjectShortName">i_cmd_get_dht11</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_master_control_unit/i_sr04_done" type="logic">
+      <obj_property name="ElementShortName">i_sr04_done</obj_property>
+      <obj_property name="ObjectShortName">i_sr04_done</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_master_control_unit/i_dht11_done" type="logic">
+      <obj_property name="ElementShortName">i_dht11_done</obj_property>
+      <obj_property name="ObjectShortName">i_dht11_done</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_master_control_unit/i_sender_done" type="logic">
+      <obj_property name="ElementShortName">i_sender_done</obj_property>
+      <obj_property name="ObjectShortName">i_sender_done</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_master_control_unit/o_sr04_start" type="logic">
+      <obj_property name="ElementShortName">o_sr04_start</obj_property>
+      <obj_property name="ObjectShortName">o_sr04_start</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_master_control_unit/o_dht11_start" type="logic">
+      <obj_property name="ElementShortName">o_dht11_start</obj_property>
+      <obj_property name="ObjectShortName">o_dht11_start</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_master_control_unit/o_sender_start" type="logic">
+      <obj_property name="ElementShortName">o_sender_start</obj_property>
+      <obj_property name="ObjectShortName">o_sender_start</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_master_control_unit/o_sender_mode" type="array">
+      <obj_property name="ElementShortName">o_sender_mode[1:0]</obj_property>
+      <obj_property name="ObjectShortName">o_sender_mode[1:0]</obj_property>
+   </wvobject>
+</wave_config>

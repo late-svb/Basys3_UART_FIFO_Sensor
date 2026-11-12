@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="tb_top_sensor_uart_fifo_sw_w_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="glbl" />
+            <top_module name="tb_top_sensor_uart_fifo_sw_w" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="0fs"></ZoomStartTime>
+      <ZoomEndTime time="259525111861fs"></ZoomEndTime>
+      <Cursor1Time time="414291142000fs"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="166"></NameColumnWidth>
+      <ValueColumnWidth column_width="80"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="1" />
+   <wvobject fp_name="group37" type="group">
+      <obj_property name="label">BASIC</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <wvobject fp_name="/tb_top_sensor_uart_fifo_sw_w/clk" type="logic">
+         <obj_property name="ElementShortName">clk</obj_property>
+         <obj_property name="ObjectShortName">clk</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_sensor_uart_fifo_sw_w/reset" type="logic">
+         <obj_property name="ElementShortName">reset</obj_property>
+         <obj_property name="ObjectShortName">reset</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_sensor_uart_fifo_sw_w/sw" type="array">
+         <obj_property name="ElementShortName">sw[3:0]</obj_property>
+         <obj_property name="ObjectShortName">sw[3:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_sensor_uart_fifo_sw_w/btn_L" type="logic">
+         <obj_property name="ElementShortName">btn_L</obj_property>
+         <obj_property name="ObjectShortName">btn_L</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_sensor_uart_fifo_sw_w/btn_U" type="logic">
+         <obj_property name="ElementShortName">btn_U</obj_property>
+         <obj_property name="ObjectShortName">btn_U</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_sensor_uart_fifo_sw_w/btn_R" type="logic">
+         <obj_property name="ElementShortName">btn_R</obj_property>
+         <obj_property name="ObjectShortName">btn_R</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_sensor_uart_fifo_sw_w/btn_D" type="logic">
+         <obj_property name="ElementShortName">btn_D</obj_property>
+         <obj_property name="ObjectShortName">btn_D</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_sensor_uart_fifo_sw_w/sr04_echo" type="logic">
+         <obj_property name="ElementShortName">sr04_echo</obj_property>
+         <obj_property name="ObjectShortName">sr04_echo</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_sensor_uart_fifo_sw_w/sr04_trigger" type="logic">
+         <obj_property name="ElementShortName">sr04_trigger</obj_property>
+         <obj_property name="ObjectShortName">sr04_trigger</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_sensor_uart_fifo_sw_w/dht11_io" type="logic">
+         <obj_property name="ElementShortName">dht11_io</obj_property>
+         <obj_property name="ObjectShortName">dht11_io</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_sensor_uart_fifo_sw_w/rx" type="logic">
+         <obj_property name="ElementShortName">rx</obj_property>
+         <obj_property name="ObjectShortName">rx</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_sensor_uart_fifo_sw_w/tx" type="logic">
+         <obj_property name="ElementShortName">tx</obj_property>
+         <obj_property name="ObjectShortName">tx</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_sensor_uart_fifo_sw_w/fnd_com" type="array">
+         <obj_property name="ElementShortName">fnd_com[3:0]</obj_property>
+         <obj_property name="ObjectShortName">fnd_com[3:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_sensor_uart_fifo_sw_w/fnd_data" type="array">
+         <obj_property name="ElementShortName">fnd_data[7:0]</obj_property>
+         <obj_property name="ObjectShortName">fnd_data[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_sensor_uart_fifo_sw_w/led" type="array">
+         <obj_property name="ElementShortName">led[15:0]</obj_property>
+         <obj_property name="ObjectShortName">led[15:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_sensor_uart_fifo_sw_w/dht11_sensor_io" type="logic">
+         <obj_property name="ElementShortName">dht11_sensor_io</obj_property>
+         <obj_property name="ObjectShortName">dht11_sensor_io</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_sensor_uart_fifo_sw_w/dht11_sensor_io_control" type="logic">
+         <obj_property name="ElementShortName">dht11_sensor_io_control</obj_property>
+         <obj_property name="ObjectShortName">dht11_sensor_io_control</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_sensor_uart_fifo_sw_w/send_data" type="array">
+         <obj_property name="ElementShortName">send_data[7:0]</obj_property>
+         <obj_property name="ObjectShortName">send_data[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_sensor_uart_fifo_sw_w/receive_data" type="array">
+         <obj_property name="ElementShortName">receive_data[7:0]</obj_property>
+         <obj_property name="ObjectShortName">receive_data[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_sensor_uart_fifo_sw_w/BAUD_TICK" type="array">
+         <obj_property name="ElementShortName">BAUD_TICK[31:0]</obj_property>
+         <obj_property name="ObjectShortName">BAUD_TICK[31:0]</obj_property>
+      </wvobject>
+   </wvobject>
+</wave_config>
