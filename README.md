@@ -9,7 +9,7 @@ Basys3 FPGA에서 스톱워치, 시계, 초음파 센서(HC-SR04), 온습도 센
 
 | 담당 | 내용 |
 | --- | --- |
-| **이도성** | **ASCII Sender 코드 설계, Top Block Diagram 제작, 재사용 모듈·센서 발표 자료 작성** |
+| **이도성** | **ASCII Sender 코드 설계, Top Block Diagram 제작** |
 | 김민 | Master Control Unit, Top Module 설계 및 시뮬레이션, ASCII Sender 시뮬레이션, 타이밍 개선, 보드 동작 검증 |
 | 수업 코드 재사용 | Stopwatch, Watch, UART, FIFO, FND Controller, 센서 등 하위 모듈은 대부분 수업에서 다룬 코드를 바탕으로 통합 |
 
